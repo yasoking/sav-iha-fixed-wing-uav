@@ -1,22 +1,24 @@
 
 # SAV-IHA | Fixed-Wing UAV Engineering Project
 
-![SolidWorks](https://img.shields.io/badge/SOLIDWORKS-CAD-red)
+![SOLIDWORKS](https://img.shields.io/badge/SOLIDWORKS-CAD-red)
 ![CFD](https://img.shields.io/badge/Engineering-CFD-blue)
 ![FEA](https://img.shields.io/badge/Engineering-FEA-orange)
 ![XFLR5](https://img.shields.io/badge/Aerodynamics-XFLR5-green)
 ![TEKNOFEST](https://img.shields.io/badge/TEKNOFEST-2026-purple)
-![Status](https://img.shields.io/badge/Status-Design%20Proposal-yellow)
+![Status](https://img.shields.io/badge/Status-Digital%20Design-yellow)
 
 ## Project Overview
 
-SAV-IHA is a fixed-wing unmanned aerial vehicle engineering project developed as part of a TEKNOFEST 2026 university competition team.
+SAV-IHA is a fixed-wing unmanned aerial vehicle (UAV) engineering project developed as part of a university engineering team for the TEKNOFEST 2026 competition.
 
-The project involved mechanical design, three-dimensional CAD modeling, aerodynamic studies, structural simulations, and preliminary system integration planning.
+The aircraft features a twin-boom configuration, a rear-mounted pusher propulsion arrangement, and an internally structured wing assembly.
+
+The project involved mechanical design, three-dimensional CAD modeling, preliminary aerodynamic analysis, computational fluid dynamics (CFD), finite element analysis (FEA), and system integration planning.
 
 This repository documents the digital engineering work completed during the design and technical proposal stage.
 
-![Aircraft Assembly](Images/1782209450475.jpg)
+![Fixed-Wing UAV](Images/fixed-wing-isometric-render.jpg)
 
 ---
 
@@ -25,9 +27,12 @@ This repository documents the digital engineering work completed during the desi
 | Parameter | Description |
 |---|---|
 | Project | SAV-IHA |
-| Category | Fixed-Wing UAV |
+| Aircraft Type | Fixed-Wing UAV |
 | Competition | TEKNOFEST 2026 |
-| Discipline | Mechatronics and Aerospace Engineering |
+| Airframe Configuration | Twin-Boom |
+| Propulsion Configuration | Pusher |
+| Investigated Airfoil | MH32 |
+| Engineering Disciplines | Mechatronics and Aerospace Engineering |
 | CAD Software | SOLIDWORKS |
 | Aerodynamic Analysis | XFLR5 and SOLIDWORKS Flow Simulation |
 | Structural Analysis | SOLIDWORKS Simulation |
@@ -37,116 +42,227 @@ This repository documents the digital engineering work completed during the desi
 
 ---
 
-## Engineering Documentation
+## Engineering Development
 
-### 1. Three-Dimensional CAD Design
+The engineering development process included:
+
+- Preliminary aircraft configuration development.
+- Airfoil characterization and aerodynamic investigation.
+- Three-dimensional mechanical design.
+- Internal wing structural modeling.
+- Aircraft assembly development.
+- Mass properties and center-of-mass evaluation.
+- Computational fluid dynamics studies.
+- Preliminary static structural analysis.
+- Technical proposal documentation.
+
+---
+
+## 1. Three-Dimensional CAD Design
 
 The aircraft was modeled in SOLIDWORKS as a complete digital assembly.
 
-The following screenshots document the external geometry and mechanical configuration of the proposed aircraft.
+The mechanical design incorporated the fuselage, wings, control surfaces, twin-boom tail arrangement, propulsion mounting, and landing gear.
 
-![Aircraft Isometric View](Images/1782204197891.jpg)
+### Aircraft Assembly
 
-![Aircraft Rear View](Images/1782204197879.jpg)
+![Aircraft CAD Assembly](Images/fixed-wing-cad-assembly.jpg)
 
-### 2. Internal Structural Modeling
+### Rear Assembly View
+
+![Aircraft Rear Assembly](Images/fixed-wing-rear-assembly.jpg)
+
+---
+
+## 2. Internal Structural Modeling
 
 The digital assembly includes internal wing structural components and airframe assembly details.
 
-![Internal Wing Structure](Images/1782254328365.jpg)
+The structural modeling process considered the arrangement of wing ribs, longitudinal structural members, and their integration with the overall aircraft geometry.
 
-### 3. Mass Properties Evaluation
+![Internal Wing Rib Structure](Images/wing-internal-rib-structure.jpg)
 
-SOLIDWORKS Mass Properties was used to examine the digital assembly's mass properties, center of mass, and moments of inertia.
+The internal structural configuration was developed as part of the preliminary mechanical design process.
 
-These values represent the CAD configuration used during the study and should not be interpreted as experimentally verified aircraft specifications.
+---
 
-![Mass Properties](Images/1782204561875.jpg)
+## 3. Mass Properties Evaluation
 
-### 4. Preliminary Aerodynamic Studies
+SOLIDWORKS Mass Properties was used to investigate the digital assembly's:
 
-Airfoil characteristics were investigated using XFLR5.
+- Calculated mass.
+- Center of mass.
+- Principal axes of inertia.
+- Principal moments of inertia.
+- Overall moments of inertia.
 
-The following screenshot documents preliminary numerical airfoil analysis.
+![Aircraft Mass Properties](Images/aircraft-mass-properties.jpg)
 
-![Airfoil Analysis](Images/1782253187127.jpg)
+The displayed values correspond to the CAD configuration used during the study. They should not be interpreted as experimentally verified aircraft specifications or final takeoff mass.
 
-### 5. Computational Fluid Dynamics (CFD)
+---
 
-SOLIDWORKS Flow Simulation was used to produce preliminary airflow and surface pressure visualizations.
+## 4. Preliminary Aerodynamic Analysis
 
-#### Surface Pressure Distribution
+XFLR5 was used to investigate the aerodynamic characteristics of the MH32 airfoil.
 
-![Pressure Distribution](Images/1782253187144.jpg)
+The preliminary aerodynamic study included:
 
-#### Velocity Contours
+- Lift coefficient characteristics.
+- Drag coefficient characteristics.
+- Lift-to-drag relationships.
+- Lift coefficient versus angle of attack.
+- Pitching moment coefficient characteristics.
+- Boundary-layer transition characteristics.
 
-![Velocity Contours](Images/1782253377272.jpg)
+![MH32 Airfoil Polar Analysis](Images/mh32-airfoil-polar-analysis.jpg)
 
-#### Flow Trajectories
+These results represent preliminary numerical airfoil analysis under the selected simulation conditions.
 
-![Flow Trajectories](Images/1782253378387.jpg)
+---
 
-These visualizations represent preliminary numerical studies rather than experimentally validated aerodynamic performance.
+## 5. Computational Fluid Dynamics (CFD)
 
-### 6. Finite Element Analysis (FEA)
+SOLIDWORKS Flow Simulation was used to investigate preliminary airflow behavior around the aircraft geometry.
+
+The studies included surface pressure distribution, velocity contours, and external airflow trajectories.
+
+### 5.1 Surface Pressure Distribution
+
+The surface pressure visualization illustrates the calculated pressure distribution across the aircraft geometry under the modeled flow conditions.
+
+![CFD Surface Pressure Distribution](Images/cfd-surface-pressure-distribution.jpg)
+
+### 5.2 Airfoil Velocity Contours
+
+Velocity contours were generated to visualize local airflow behavior around the wing section and its downstream wake.
+
+![CFD Airfoil Velocity Contours](Images/cfd-airfoil-velocity-contours.jpg)
+
+### 5.3 Aircraft Flow Trajectories
+
+Flow trajectories were generated to visualize external airflow around the complete aircraft assembly.
+
+![CFD Aircraft Flow Trajectories](Images/cfd-aircraft-flow-trajectories.jpg)
+
+### CFD Limitations
+
+The presented CFD results are preliminary numerical visualizations.
+
+Their accuracy depends on the computational domain, mesh resolution, boundary conditions, turbulence modeling, and numerical convergence.
+
+Experimental aerodynamic validation and mesh-independence verification are not documented in this repository.
+
+---
+
+## 6. Finite Element Analysis (FEA)
 
 A preliminary static structural study was conducted using SOLIDWORKS Simulation.
 
-The following screenshot illustrates the calculated von Mises stress distribution for the modeled load case.
+The study was intended to investigate the structural response of the modeled aircraft configuration under a selected numerical load case.
 
-![Static Structural Analysis](Images/1782253187272.jpg)
+### Von Mises Stress Distribution
 
-The numerical results are dependent on the simulation assumptions, material properties, applied loads, mesh, and boundary conditions. Physical structural validation was not conducted.
+![FEA Von Mises Stress](Images/fea-von-mises-stress.jpg)
+
+The visualization presents the calculated von Mises stress distribution for the modeled load case.
+
+The displayed deformation is scaled for visualization and does not represent the actual deformation magnitude.
+
+### Structural Analysis Limitations
+
+The numerical results depend on:
+
+- Assigned material properties.
+- Applied loads.
+- Structural constraints.
+- Component connections.
+- Mesh resolution.
+- Simulation assumptions.
+
+Physical structural testing was not conducted. Therefore, the results should not be interpreted as certification of structural integrity or flightworthiness.
 
 ---
 
 ## Technical Skills Demonstrated
 
-| Engineering Discipline | Skills |
+| Engineering Discipline | Technical Skills |
 |---|---|
-| Mechanical Design | 3D modeling and assembly design |
+| Mechanical Design | Aircraft geometry and mechanical assembly design |
 | CAD | SOLIDWORKS part and assembly modeling |
-| Structural Modeling | Internal airframe representation |
-| CAE | Numerical engineering simulation |
-| CFD | Pressure and airflow visualization |
-| FEA | Static structural stress analysis |
+| Structural Modeling | Internal wing and airframe representation |
 | Aerodynamics | Preliminary airfoil characterization |
-| Engineering Documentation | Technical visualization and project documentation |
+| CFD | External airflow and pressure visualization |
+| FEA | Static structural stress analysis |
+| Mass Properties | Center-of-mass and inertia evaluation |
+| CAE | Numerical engineering simulation |
+| Systems Engineering | Preliminary aircraft system integration planning |
+| Technical Documentation | Engineering visualization and proposal documentation |
 
 ---
 
 ## Software and Engineering Tools
 
-- SOLIDWORKS
-- SOLIDWORKS Simulation
-- SOLIDWORKS Flow Simulation
-- XFLR5
+| Software | Application |
+|---|---|
+| SOLIDWORKS | Mechanical design and 3D CAD modeling |
+| SOLIDWORKS Simulation | Preliminary finite element analysis |
+| SOLIDWORKS Flow Simulation | Computational fluid dynamics |
+| XFLR5 | Preliminary airfoil aerodynamic analysis |
 
 ---
 
 ## Project Status
 
+| Development Activity | Status |
+|---|---|
+| Aircraft Configuration Design | Completed |
+| 3D CAD Modeling | Completed |
+| Internal Structural Modeling | Completed |
+| Mass Properties Evaluation | Preliminary Study Completed |
+| Airfoil Analysis | Preliminary Study Completed |
+| CFD Analysis | Preliminary Study Completed |
+| FEA Analysis | Preliminary Study Completed |
+| Physical Manufacturing | Not Conducted |
+| Flight Testing | Not Conducted |
+| Autonomous System Implementation | Not Validated |
+
 The project was developed for the TEKNOFEST 2026 technical proposal stage.
 
 The technical proposal did not advance beyond the competition review stage. Consequently, the aircraft was not physically manufactured or flight-tested.
 
-The repository presents completed digital design work and preliminary numerical studies.
-
-Autonomous functionality and other proposed mission capabilities were not physically implemented or validated.
+This repository presents the completed digital design work and preliminary numerical engineering studies.
 
 ---
 
-## Repository Contents
+## Repository Structure
 
-The `Images/` directory contains screenshots documenting:
+```text
+SAV-IHA/
+├── CAD/
+├── Images/
+│   ├── aircraft-mass-properties.jpg
+│   ├── cfd-aircraft-flow-trajectories.jpg
+│   ├── cfd-airfoil-velocity-contours.jpg
+│   ├── cfd-surface-pressure-distribution.jpg
+│   ├── fea-von-mises-stress.jpg
+│   ├── fixed-wing-cad-assembly.jpg
+│   ├── fixed-wing-isometric-render.jpg
+│   ├── fixed-wing-rear-assembly.jpg
+│   ├── mh32-airfoil-polar-analysis.jpg
+│   └── wing-internal-rib-structure.jpg
+├── docs/
+└── README.md
+```
 
-- Three-dimensional aircraft assemblies
-- Internal structural modeling
-- CAD mass properties
-- Preliminary airfoil studies
-- CFD visualizations
-- Static structural simulation
+### Directory Description
+
+| Directory | Purpose |
+|---|---|
+| CAD/ | Intended for CAD source files and engineering models |
+| Images/ | CAD screenshots and numerical simulation visualizations |
+| docs/ | Intended for technical reports and engineering documentation |
+| README.md | Project overview and engineering documentation |
 
 Additional source models and technical documents may be included when available and authorized for public distribution.
 
@@ -154,7 +270,9 @@ Additional source models and technical documents may be included when available 
 
 ## Engineering Experience
 
-This project provided practical experience in integrating mechanical design, CAD modeling, computational analysis, and technical documentation within a multidisciplinary university engineering project.
+This project provided practical experience in integrating mechanical design, aerodynamic analysis, structural simulation, and engineering documentation within a multidisciplinary university engineering environment.
+
+The project demonstrates the application of CAD and CAE tools throughout the preliminary development process of a fixed-wing unmanned aerial vehicle.
 
 ---
 
@@ -162,8 +280,18 @@ This project provided practical experience in integrating mechanical design, CAD
 
 Developed as part of a university engineering team participating in the TEKNOFEST 2026 technical proposal process.
 
+This repository is maintained as part of a professional mechatronics and UAV engineering portfolio.
+
 ---
 
-## License
+## References and Engineering Tools
 
-See the [LICENSE](LICENSE) file for licensing information.
+- [SOLIDWORKS](https://www.solidworks.com/)
+- [SOLIDWORKS Simulation](https://www.solidworks.com/product/solidworks-simulation)
+- [SOLIDWORKS Flow Simulation](https://www.solidworks.com/product/solidworks-flow-simulation)
+- [XFLR5](https://www.xflr5.tech/)
+- [TEKNOFEST](https://www.teknofest.org/)
+
+---
+
+**Project Category:** Fixed-Wing UAV | Mechanical Design | Aerodynamics | CFD | FEA | CAD/CAE | Mechatronics Engineering
